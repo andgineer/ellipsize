@@ -1,7 +1,8 @@
 """Visualize huge Python objects as nicely reduced strings."""
 
+from collections.abc import Hashable
 from pprint import pformat
-from typing import Any, Hashable, Union
+from typing import Any, Union
 
 EllipsizedValue = Union[
     int,

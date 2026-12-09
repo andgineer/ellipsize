@@ -66,7 +66,7 @@ The library truncates large Python objects (lists, dicts, nested structures) usi
 
 ## Development Requirements
 
-- **Python 3.8+** (recommended 3.12)
+- **Python 3.10+** (recommended 3.12)
 - **UV package manager** (automatically installed via activate.sh)
 - **Source activation script** must be run: `. ./activate.sh`
 - Pre-commit hooks are automatically installed for code quality enforcement

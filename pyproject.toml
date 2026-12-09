@@ -21,7 +21,7 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 readme = "README.md"
-requires-python = ">=3.8"
+requires-python = ">=3.10"
 dependencies = []
 authors = [
     { name = "Andrey Sorokin", email = "andrey@sorokin.engineer" },
