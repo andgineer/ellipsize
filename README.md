@@ -5,8 +5,8 @@
 | Name                           |    Stmts |     Miss |   Cover |   Missing |
 |------------------------------- | -------: | -------: | ------: | --------: |
 | src/ellipsize/\_\_about\_\_.py |        1 |        1 |      0% |         1 |
-| src/ellipsize/ellipsize.py     |       39 |        0 |    100% |           |
-| **TOTAL**                      |   **40** |    **1** | **98%** |           |
+| src/ellipsize/ellipsize.py     |       40 |        0 |    100% |           |
+| **TOTAL**                      |   **41** |    **1** | **98%** |           |
 
 
 ## Setup coverage badge
