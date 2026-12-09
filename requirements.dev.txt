@@ -157,7 +157,7 @@ six==1.16.0
     # via python-dateutil
 snowballstemmer==2.2.0
     # via pydocstyle
-toml==0.10.2
+tomli-w==1.2.0
     # via -r requirements.dev.in
 tomlkit==0.12.2
     # via pylint
