@@ -6,10 +6,10 @@ unset CONDA_PREFIX  # if conda is installed, it will mess with the virtual env
 
 START_TIME=$(date +%s)
 
-uv pip compile requirements.in --output-file=requirements.txt
+uv pip compile requirements.in --universal --python-version 3.10 --output-file=requirements.txt
 REQS_TIME=$(date +%s)
 
-uv pip compile requirements.dev.in --output-file=requirements.dev.txt
+uv pip compile requirements.dev.in --universal --python-version 3.10 --output-file=requirements.dev.txt
 
 END_TIME=$(date +%s)
 
